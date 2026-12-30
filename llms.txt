@@ -1,0 +1,52 @@
+# Mille Lueurs
+
+> Réunissez les messages et les vocaux de vos proches dans un ciel étoilé, scellé jusqu’au jour J. Gratuit, sans compte, pour un anniversaire, un mariage ou un départ.
+
+Éditeur : TechBros (https://techbros.space). Langue : français. Prix : gratuit.
+
+## Pages
+
+- [Mille Lueurs : un ciel de messages qui s’allume le jour J](https://millelueurs.netlify.app/): Réunissez les messages et les vocaux de vos proches dans un ciel étoilé, scellé jusqu’au jour J. Gratuit, sans compte, pour un anniversaire, un mariage ou un départ.
+- [Créer un ciel de messages gratuit | Mille Lueurs](https://millelueurs.netlify.app/creer/): Choisissez un prénom, une occasion et une date d’ouverture. Vous obtenez aussitôt un lien à envoyer à vos proches.
+- [Vœux de bonne année 2027 : un ciel qui s’ouvre à minuit | Mille Lueurs](https://millelueurs.netlify.app/nouvel-an/): Réunissez les vœux et les vocaux de la famille et des amis dans un ciel scellé qui s’ouvre le 1er janvier 2027 à minuit. Gratuit, sans compte.
+- [Messages d’anniversaire de tous ses proches, réunis dans un ciel | Mille Lueurs](https://millelueurs.netlify.app/anniversaire/): Réunissez en secret les vœux d’anniversaire et les vocaux des amis et de la famille. Le ciel s’allume à l’heure exacte de l’anniversaire.
+- [Un livre d’or de mariage à ouvrir plus tard, avec des vocaux | Mille Lueurs](https://millelueurs.netlify.app/mariage/): Remplacez le livre d’or par un ciel de messages et de vocaux d’invités, à ouvrir au premier anniversaire de mariage.
+- [Félicitations de diplôme : réunissez les messages de tous | Mille Lueurs](https://millelueurs.netlify.app/diplome/): Famille, amis et professeurs laissent leurs félicitations dans un ciel scellé, qui s’ouvre le jour de la remise du diplôme.
+- [Messages pour un proche qui part loin ou vit à l’étranger | Mille Lueurs](https://millelueurs.netlify.app/depart/): Un ciel de messages et de voix de la famille pour un départ, un premier jour à l’étranger ou un soir où la maison manque.
+- [Messages de Noël de toute la famille, à ouvrir le 25 décembre | Mille Lueurs](https://millelueurs.netlify.app/noel/): Réunissez les messages et les vocaux de Noël de la famille et des amis dans un ciel scellé, qui s’ouvre le 25 décembre. Gratuit, sans compte.
+- [Confidentialité | Mille Lueurs](https://millelueurs.netlify.app/confidentialite/): Ce que Mille Lueurs conserve, pourquoi, combien de temps, et comment tout effacer.
+- [Conditions d’utilisation | Mille Lueurs](https://millelueurs.netlify.app/conditions/): Les règles simples pour utiliser Mille Lueurs.
+
+## Questions fréquentes
+
+### Qu’est-ce que Mille Lueurs ?
+
+Mille Lueurs est un site gratuit qui réunit les messages écrits et vocaux de vos proches dans un ciel étoilé. Tout reste scellé jusqu’à la date choisie. Ce jour-là, le ciel s’allume et chaque lueur révèle son message.
+
+### Faut-il créer un compte ?
+
+Non. La personne qui crée le ciel reçoit un lien personnel qui prouve qu’il est à elle. Les invités écrivent simplement leur nom, ou restent anonymes.
+
+### Peut-on lire les messages avant la date ?
+
+Non. Le serveur ne transmet aucun message, aucun nom et aucun vocal avant l’ouverture, même à la personne qui a créé le ciel.
+
+### Qui peut lire les messages après l’ouverture ?
+
+Toute personne qui a le lien du ciel, sauf pour les messages marqués « seulement pour » : ceux-là ne s’affichent qu’avec le lien personnel du ciel.
+
+### Peut-on envoyer des vœux de bonne année à minuit ?
+
+Oui. Choisissez l’occasion Nouvel An : l’ouverture se fait toujours le 1er janvier, à minuit par défaut. De la même façon, un ciel de Noël s’ouvre toujours le 25 décembre. Vos proches déposent leurs vœux et leurs vocaux avant, et tout s’ouvre au même instant. Vous pouvez aussi choisir le 1er janvier suivant, pour relire vos promesses un an plus tard.
+
+### Combien de messages un ciel peut-il recevoir ?
+
+Jusqu’à 500 lueurs par ciel. Chaque message compte 1 500 caractères au plus et peut contenir un vocal d’une minute.
+
+### Comment offrir le ciel à quelqu’un ?
+
+Envoyez-lui le lien personnel le jour de l’ouverture. Il pourra lire aussi les messages privés, et gérer le ciel.
+
+### Peut-on supprimer un message ou un ciel ?
+
+Oui. Un invité peut retirer son message depuis l’appareil qui l’a envoyé. Le lien personnel permet d’effacer un message ouvert ou tout le ciel, vocaux compris.
